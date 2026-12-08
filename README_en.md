@@ -12,11 +12,11 @@ Please visit: [K5Web]( https://k5.vicicode.com/)
 # [Custom Bootloader](https://github.com/losehu/uv-k5-bootloader-custom)
 * Achieves firmware switching by creating a bootloader loaded into RAM
 * Can switch any firmware
-* Currently only applicable to 4Mib EEPROM, can be easily expanded to other EEPROM sizes by modifying the code
+* Currently only applicable to 4Mbit EEPROM, can be easily expanded to other EEPROM sizes by modifying the code
   
 # [Standalone Doppler Satellite Firmware](https://github.com/losehu/uv-k5-firmware-custom/tree/doppler)
 * Can independently calculate up to 40 satellites’ angles, altitudes, speeds, distances, and frequency offsets
-* Requires expansion of 2Mit or larger EEPROM
+* Requires expansion of 2Mbit or larger EEPROM
 * Can display satellite positions with azimuth map
   
 # [Larger Firmware System](https://github.com/losehu/uv-k5-system-custom/)
@@ -31,11 +31,11 @@ Please visit: [K5Web]( https://k5.vicicode.com/)
 | Version       | Language | EEPROM Requirement | MDC1200 | Doppler Mode | Spectrum | Radio | Chinese Channel Name | Custom Boot Image | Boot Image | Chinese Input Method | SMS |
 |---------------|----------|---------------------|---------|--------------|----------|-------|----------------------|-------------------|------------|----------------------|-----|
 | LOSEHUxxx     | Chinese | No expansion needed  | ✅      | ❌           | ✅       | ✅    | ❌                   | ❌                | ❌         | ❌                   | ✅  |
-| LOSEHUxxxK    | Chinese | 1Mib or above       | ✅      | ✅           | ✅       | ✅    | ✅                   | ✅                | ✅         | ❌                   | ❌  |
-| LOSEHUxxxH    | Chinese | 2Mib or above       | ✅      | ✅           | ✅       | ✅    | ✅                   | ✅                | ✅         | ✅                   | ❌  |
-| LOSEHUxxxHS   | Chinese | 2Mib or above       | ❌      | ❌           | ✅       | ✅    | ✅                   | ✅                | ✅         | ✅                   | ❌  |
+| LOSEHUxxxK    | Chinese | 1Mbit or above       | ✅      | ✅           | ✅       | ✅    | ✅                   | ✅                | ✅         | ❌                   | ❌  |
+| LOSEHUxxxH    | Chinese | 2Mbit or above       | ✅      | ✅           | ✅       | ✅    | ✅                   | ✅                | ✅         | ✅                   | ❌  |
+| LOSEHUxxxHS   | Chinese | 2Mbit or above       | ❌      | ❌           | ✅       | ✅    | ✅                   | ✅                | ✅         | ✅                   | ❌  |
 | LOSEHUxxxE    | English | No expansion needed  | ✅      | ❌           | ✅       | ✅    | ❌                   | ❌                | ❌         | ❌                   | ✅  |
-| LOSEHUxxxEK   | English | 1Mib or above       | ✅      | ✅           | ✅       | ✅    | ❌                   | ✅                | ✅         | ❌                   | ❌  |
+| LOSEHUxxxEK   | English | 1Mbit or above       | ✅      | ✅           | ✅       | ✅    | ❌                   | ✅                | ✅         | ❌                   | ❌  |
 
 ### Explanation:
 - ✅ means the feature is supported
